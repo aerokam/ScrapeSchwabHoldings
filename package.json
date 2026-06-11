@@ -1,0 +1,12 @@
+{
+  "name": "schwab-holdings-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "getSchwabHoldings.js",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1067.0",
+    "cheerio": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "undici": "^7.16.0"
+  }
+}
